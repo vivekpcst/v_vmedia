@@ -1,0 +1,44 @@
+name: v_media
+description: "A new Flutter project."
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+  flutter_riverpod: ^3.3.2
+  just_audio: ^0.10.6
+  on_audio_query_pluse: ^3.0.7
+  permission_handler: ^12.0.1
+  connectivity_plus: ^7.3.1
+  http: ^1.6.0
+  path_provider: ^2.1.6
+  crypto: ^3.0.7
+  just_audio_background: ^0.0.1-beta.17
+  photo_manager: ^3.12.0
+  photo_manager_image_provider: ^2.2.0
+  video_player: ^2.11.1
+  chewie: ^1.8.1
+  screen_brightness: ^2.1.2
+  volume_controller: ^3.3.3
+  wakelock_plus: ^1.2.8
+  cached_network_image: ^3.4.1
+
+dependency_overrides:
+  win32: ^5.5.4
+  package_info_plus: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
